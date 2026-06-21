@@ -1,0 +1,62 @@
+[
+  {
+    "name": "hackathon_during_midterms",
+    "similar_count": 1,
+    "baseline": {"avg_sleep_hours": 6.4, "min_sleep_hours": 5.0, "current_open_commitments": 7, "weekly_deep_work_hours": 12, "weekly_creative_output_score": 6, "current_cognitive_load": 76, "stress_threshold": 7, "focus_threshold": 5, "overload_signals": ["late replies"]},
+    "decision": {"title": "Join another hackathon", "prompt": "Should I join another hackathon this month?", "category": "commitment", "option_a": {"label": "Join", "description": "Join as backend lead with urgent deadline pressure.", "weekly_hours": 10}, "option_b": {"label": "Delay", "description": "Delay and protect recovery blocks.", "weekly_hours": 2}}
+  },
+  {
+    "name": "lab_role_finals",
+    "similar_count": 3,
+    "baseline": {"avg_sleep_hours": 7.1, "min_sleep_hours": 5.8, "current_open_commitments": 5, "weekly_deep_work_hours": 15, "weekly_creative_output_score": 7, "current_cognitive_load": 62, "stress_threshold": 7, "focus_threshold": 5, "overload_signals": ["missed workouts"]},
+    "decision": {"title": "Accept research lab role", "prompt": "A professor offered a lab role during finals.", "category": "academic", "option_a": {"label": "Accept", "description": "Accept the lab role with weekly experiments.", "weekly_hours": 8}, "option_b": {"label": "Pilot", "description": "Negotiate a two-week pilot and reduce scope.", "weekly_hours": 3}}
+  },
+  {
+    "name": "startup_sprint",
+    "similar_count": 5,
+    "baseline": {"avg_sleep_hours": 6.7, "min_sleep_hours": 5.2, "current_open_commitments": 8, "weekly_deep_work_hours": 10, "weekly_creative_output_score": 6, "current_cognitive_load": 81, "stress_threshold": 8, "focus_threshold": 5, "overload_signals": ["low deep work"]},
+    "decision": {"title": "Join startup sprint", "prompt": "A friend wants a two-week startup sprint.", "category": "startup", "option_a": {"label": "Sprint", "description": "Join urgent startup build as lead.", "weekly_hours": 14}, "option_b": {"label": "Advise", "description": "Advise once weekly and decline build ownership.", "weekly_hours": 2}}
+  },
+  {
+    "name": "club_election",
+    "similar_count": 2,
+    "baseline": {"avg_sleep_hours": 7.4, "min_sleep_hours": 6.0, "current_open_commitments": 4, "weekly_deep_work_hours": 18, "weekly_creative_output_score": 8, "current_cognitive_load": 54, "stress_threshold": 7, "focus_threshold": 5, "overload_signals": ["calendar crowding"]},
+    "decision": {"title": "Run for club office", "prompt": "Should I run for treasurer?", "category": "leadership", "option_a": {"label": "Run", "description": "Run for club office and manage deadlines.", "weekly_hours": 6}, "option_b": {"label": "Support", "description": "Support another candidate and reduce meetings.", "weekly_hours": 1}}
+  },
+  {
+    "name": "freelance_project",
+    "similar_count": 4,
+    "baseline": {"avg_sleep_hours": 6.1, "min_sleep_hours": 4.8, "current_open_commitments": 9, "weekly_deep_work_hours": 8, "weekly_creative_output_score": 5, "current_cognitive_load": 88, "stress_threshold": 7, "focus_threshold": 5, "overload_signals": ["all-nighters"]},
+    "decision": {"title": "Take freelance project", "prompt": "A paid project arrived near exam week.", "category": "workload", "option_a": {"label": "Accept", "description": "Accept urgent client deadline.", "weekly_hours": 12}, "option_b": {"label": "Refer", "description": "Refer it out and keep one review call.", "weekly_hours": 1}}
+  },
+  {
+    "name": "fitness_challenge",
+    "similar_count": 0,
+    "baseline": {"avg_sleep_hours": 7.8, "min_sleep_hours": 6.4, "current_open_commitments": 3, "weekly_deep_work_hours": 20, "weekly_creative_output_score": 8, "current_cognitive_load": 42, "stress_threshold": 7, "focus_threshold": 5, "overload_signals": []},
+    "decision": {"title": "Join fitness challenge", "prompt": "A friend invited me to an early morning fitness challenge.", "category": "rest", "option_a": {"label": "Join", "description": "Join daily morning challenge.", "weekly_hours": 5}, "option_b": {"label": "Weekend", "description": "Do weekend-only version and protect sleep.", "weekly_hours": 2}}
+  },
+  {
+    "name": "course_overload",
+    "similar_count": 3,
+    "baseline": {"avg_sleep_hours": 6.9, "min_sleep_hours": 5.4, "current_open_commitments": 6, "weekly_deep_work_hours": 14, "weekly_creative_output_score": 7, "current_cognitive_load": 68, "stress_threshold": 7, "focus_threshold": 5, "overload_signals": ["missed lectures"]},
+    "decision": {"title": "Add elective course", "prompt": "Should I add one more elective?", "category": "academic", "option_a": {"label": "Add", "description": "Add course with weekly assignments and exam.", "weekly_hours": 7}, "option_b": {"label": "Audit", "description": "Audit informally and delay credits.", "weekly_hours": 2}}
+  },
+  {
+    "name": "creator_series",
+    "similar_count": 2,
+    "baseline": {"avg_sleep_hours": 7.0, "min_sleep_hours": 5.5, "current_open_commitments": 5, "weekly_deep_work_hours": 16, "weekly_creative_output_score": 7, "current_cognitive_load": 58, "stress_threshold": 7, "focus_threshold": 5, "overload_signals": ["unfinished drafts"]},
+    "decision": {"title": "Launch video series", "prompt": "Should I launch a weekly creator series?", "category": "creative", "option_a": {"label": "Launch", "description": "Launch weekly deadline-driven content.", "weekly_hours": 9}, "option_b": {"label": "Batch", "description": "Batch two pilots and pause public launch.", "weekly_hours": 3}}
+  },
+  {
+    "name": "exam_volunteering",
+    "similar_count": 1,
+    "baseline": {"avg_sleep_hours": 6.3, "min_sleep_hours": 4.9, "current_open_commitments": 7, "weekly_deep_work_hours": 11, "weekly_creative_output_score": 6, "current_cognitive_load": 73, "stress_threshold": 7, "focus_threshold": 5, "overload_signals": ["deadline slips"]},
+    "decision": {"title": "Volunteer during exams", "prompt": "A campus group needs exam-week volunteers.", "category": "commitment", "option_a": {"label": "Volunteer", "description": "Volunteer evenings during exam week.", "weekly_hours": 7}, "option_b": {"label": "Donate", "description": "Donate resources and decline shifts.", "weekly_hours": 1}}
+  },
+  {
+    "name": "internship_interview_prep",
+    "similar_count": 5,
+    "baseline": {"avg_sleep_hours": 7.2, "min_sleep_hours": 5.9, "current_open_commitments": 4, "weekly_deep_work_hours": 17, "weekly_creative_output_score": 8, "current_cognitive_load": 52, "stress_threshold": 7, "focus_threshold": 5, "overload_signals": ["context switching"]},
+    "decision": {"title": "Interview prep sprint", "prompt": "Should I do a prep sprint before internship interviews?", "category": "career", "option_a": {"label": "Sprint", "description": "Urgent interview sprint every evening.", "weekly_hours": 8}, "option_b": {"label": "Structured", "description": "Three focused sessions and protect recovery.", "weekly_hours": 3}}
+  }
+]
